@@ -44,7 +44,7 @@
   "engines": {
     "node": ">=22"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Search official Codeforces problem metadata through a small MCP server.",
   "author": "Kether Works contributors",
   "repository": {

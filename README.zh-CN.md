@@ -93,4 +93,4 @@ npm run deploy:dry
 
 ## 许可证
 
-适配器源码使用 MIT 许可证。题目内容和平台商标不因本仓库重新授权。
+适配器源码使用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）许可证。题目内容和平台商标不因本仓库重新授权。

@@ -95,5 +95,5 @@ npm run deploy:dry
 
 ## License
 
-Adapter source code is MIT licensed. Judge problem content and trademarks are not relicensed by
+Adapter source code is licensed under [MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). Judge problem content and trademarks are not relicensed by
 this repository.
